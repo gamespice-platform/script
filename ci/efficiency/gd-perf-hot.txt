@@ -1,0 +1,13 @@
+# Runtime scripts checked by gs-ci scripts/check-gd-perf.py (tools/gd_perf_lint.py).
+# One fnmatch glob per line over tracked paths. Baseline: ci/efficiency/gd-perf.tsv (shrink only).
+addons/gs_script/core/gs_script_actions.gd
+addons/gs_script/core/gs_script_codec.gd
+addons/gs_script/core/gs_script_conditions.gd
+addons/gs_script/core/gs_script_config.gd
+addons/gs_script/core/gs_script_document.gd
+addons/gs_script/gs_script_api.gd
+addons/gs_script/gs_script_plugin.gd
+addons/gs_script/runtime/gs_script_runner.gd
+
+# Run once or per event (specs, validation, parsing, serialization), not per frame:
+cold+: ^(from_.*|to_.*|describe.*|specs|cvar_specs|set_cvar|follow_cvars|validate.*|parse_.*|_parse_.*|serialize.*|deserialize.*|save.*|_save.*|open.*|close.*|start.*|stop.*|connect.*|disconnect.*)$
