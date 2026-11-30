@@ -1,4 +1,4 @@
-[![Script - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/144-gs-script)
+[![Script - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/script/main/docs/banner.png)](https://moddingcommunity.com/a/144-gs-script)
 
 Sandboxed, data-driven scripting for community servers, for Godot 4.7+. A script is a document: rules that say *when this event happens, and these conditions hold, run these whitelisted actions*. Every action has a cost, a tick spends at most a budget, and nothing in a document can run code. Part of the [GameSpice](https://github.com/gamespice-platform) family. It needs only [GameSpice Core](https://github.com/gamespice-platform/core).
 
