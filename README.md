@@ -4,10 +4,28 @@ Sandboxed, data-driven scripting for community servers, for Godot 4.7+. A script
 
 A community server wants its players to script a map or a mode without handing them a way to hang or exploit the server. So a script here is data the server validates in full before it loads, and the only things it can do are the actions the game has registered.
 
-## Install
+## What it does
+
+| Feature | State |
+| --- | --- |
+| Rules as data: when an event fires and conditions hold, run whitelisted actions | Works |
+| Built-in actions: `message`, `set_var`, `add_var`, `toggle_var`, `enable_rule`, `disable_rule`, `emit` | Works |
+| Actions your game registers | Works |
+| Cooldowns, `once`, `ctx.<key>` conditions | Works |
+| Per-tick cost budget and event queue limit | Works |
+| Full validation before a document loads; JSON text only, never code | Works |
+| `snapshot()` and `restore()` of variables, rules and cooldowns | Works |
+| Loops, `eval`, expressions, mod loading | Not by design |
+
+## Install / Getting started
 
 1. Copy `addons/gs_script/` and `addons/gs_core/` into your project.
 2. Enable GameSpice Script in *Project > Project Settings > Plugins*.
+
+```bash
+git clone https://github.com/gamespice-platform/script
+cp -r script/addons/gs_script your-project/addons/   # then enable the plugin; copy gs_core too
+```
 
 ## Quick start
 
