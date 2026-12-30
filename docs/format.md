@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # Script document format
 
 A document is a Dictionary (or JSON text) with `version` and `rules`.

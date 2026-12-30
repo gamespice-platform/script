@@ -106,6 +106,10 @@ No shipped game uses it yet; the example scene (`script_selftest`) shows it.
 
 The whole collection is at [zeesgames.com](https://zeesgames.com).
 
+## Documentation
+
+- [`docs/format.md`](docs/format.md): A document is a Dictionary (or JSON text) with version and rules.
+
 ## Status
 
 GameSpice is still a big work in progress and in active development. A lot of it works, but it is not ready yet.
